@@ -34,10 +34,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/IYoni/safe_transaction"
   },
   "publishConfig": {
-    "@microspace:registry": ""
+    "access": "public"
   },
   "devDependencies": {
     "@types/chai": "^5.2.2",
