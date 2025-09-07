@@ -1,5 +1,7 @@
 # Transaction Handler
 
+[npm: microspace-transaction-handler](https://www.npmjs.com/package/microspace-transaction-handler)
+
 A lightweight yet powerful transaction handler for **MongoDB + Express**, built with **microservices architecture** in mind.  
 It abstracts away session handling, coordination, and rollback logic so your services can run distributed transactions reliably.
 
@@ -17,8 +19,10 @@ It abstracts away session handling, coordination, and rollback logic so your ser
 
 ## Installation
 
+Package on npm: [microspace-transaction-handler](https://www.npmjs.com/package/microspace-transaction-handler)
+
 ```bash
-npm install @microspace/transaction-handler
+npm install microspace-transaction-handler
 ```
 
 **Note**: This package includes Mongoose as a dependency, so you don't need to install it separately. Mongoose 7.0+ is automatically included with the package.
