@@ -1,5 +1,5 @@
 {
-  "name": "@microspace/transaction-handler",
+  "name": "microspace-transaction-handler",
   "version": "1.0.1",
   "description": "A robust transaction handler package for microservices architecture, managing MongoDB transactions with Express middleware support and distributed transaction patterns",
   "main": "build/index.js",
@@ -34,7 +34,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/IYoni/safe_transaction"
+    "url": "git+https://github.com/IYoni/safe_transaction.git"
   },
   "publishConfig": {
     "access": "public"
