@@ -1,6 +1,6 @@
 {
   "name": "@microspace/transaction-handler",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A robust transaction handler package for microservices architecture, managing MongoDB transactions with Express middleware support and distributed transaction patterns",
   "main": "build/index.js",
   "types": "build/index.d.ts",
